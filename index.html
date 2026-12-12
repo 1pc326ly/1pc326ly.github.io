@@ -1,25 +1,131 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <link rel="icon" href="./favicon.svg?v=3" type="image/svg+xml">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hello World</title>
-  <style>
-    body {
-      background-color: #0d1117;
-      color: #58a6ff;
-      font-family: monospace;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      margin: 0;
-    }
-    h1 { font-size: 3rem; }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+  <title>Vis — 1pc326ly.com</title>
+  <meta name="description" content="Vis (비스)의 개인 홈페이지 — 1pc326ly.com" />
+
+  <!-- Academic Serif & Monospace Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/chokkomi.css" />
+  <script src="js/theme.js"></script>
 </head>
 <body>
-  <h1>Hello, World! 🚀</h1>
+  <div class="page-wrap">
+    <header class="site-header">
+      <div class="site-brand">
+        <h1 class="site-title">
+          <span class="vis-trigger" id="vis-trigger" title="Vis">Vis</span>
+          <span style="color: var(--text-faint); font-weight: 400; font-size: 1.05rem;"> / </span>
+          <span class="vis-trigger" id="vis-trigger-ko">비스</span>
+        </h1>
+        <p class="site-subtitle">1pc326ly.com</p>
+      </div>
+
+      <nav class="site-nav" aria-label="주 메뉴">
+        <a href="#about">About</a>
+        <a href="#notes">Notes</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="theme-toggle" type="button">dark</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="hero-lead">
+          조용히 생각하고, 기록하고, 작은 것들을 만듭니다.
+        </p>
+        <p class="hero-meta">
+          1 pc ≈ 3.26156 ly · Seoul, KST
+        </p>
+      </section>
+
+      <section class="section" id="about">
+        <h2 class="section-heading">
+          <span class="section-num">§ 1</span>
+          About
+        </h2>
+        <p>
+          안녕하세요, <strong>비스(Vis)</strong>입니다. 수학과 물리, 컴퓨터, 그리고 가끔은 아주 사소한 것들에 관심이 많습니다.
+          이 공간은 정리해 두고 싶은 노트와 작업물들을 조판하듯 차분하게 쌓아두기 위해 만들었습니다.
+        </p>
+        <p>
+          페이지가 조금 심심해 보일 수도 있습니다. 원래는 정말 아무것도 없는 빈 여백뿐이었는데,
+          가끔 구석에서 이상한 기척이 느껴진다면 그냥 모른 척해 주세요.
+        </p>
+      </section>
+
+      <section class="section" id="notes">
+        <h2 class="section-heading">
+          <span class="section-num">§ 2</span>
+          Notes
+        </h2>
+        <ul class="entry-list">
+          <li class="entry-item">
+            <span class="entry-date">2026-10-19</span>
+            <a class="entry-title" href="notes/parsec.html">1 파섹은 왜 약 3.26 광년인가</a>
+            <p class="entry-desc">
+              연주시차 1″의 정의와 작은 각 근사, 그리고 도메인 이름 <code>1pc326ly</code>에 대한 짧은 메모. (KaTeX 수식 샘플)
+            </p>
+          </li>
+          <li class="entry-item">
+            <span class="entry-date">2026-10-12</span>
+            <a class="entry-title" href="404.html">아직 쓰지 않은 노트로 가는 길</a>
+            <p class="entry-desc">
+              미완성 링크 예시 — 404 페이지로 이동합니다.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="projects">
+        <h2 class="section-heading">
+          <span class="section-num">§ 3</span>
+          Projects
+        </h2>
+        <ul class="entry-list">
+          <li class="entry-item">
+            <span class="entry-date">2026</span>
+            <a class="entry-title" href="#">1pc326ly.com</a>
+            <p class="entry-desc">
+              미니멀한 논문 스타일의 개인 홈페이지. 여백을 넉넉하게 두었습니다.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="contact">
+        <h2 class="section-heading">
+          <span class="section-num">§ 4</span>
+          Contact
+        </h2>
+        <p>
+          이야기를 나누고 싶거나 오타를 발견하셨다면 아래로 편하게 연락해 주세요.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:vis@1pc326ly.com">vis@1pc326ly.com</a>
+          <a href="https://github.com/1pc326ly" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Vis · 1pc326ly.com</span>
+      <span>Set in Newsreader &amp; Gowun Batang</span>
+    </footer>
+  </div>
+
+  <!-- Quiet margin layer for Chokkomi & Papa -->
+  <div id="chokkomi-layer" aria-hidden="true"></div>
+
+  <script src="js/chokkomi-svg.js"></script>
+  <script src="js/chokkomi.js"></script>
 </body>
 </html>

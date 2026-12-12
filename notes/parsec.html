@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+  <title>1 파섹은 왜 약 3.26 광년인가 — Vis</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX for LaTeX math rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, { delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}] });"></script>
+
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/chokkomi.css" />
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header">
+      <div class="site-brand">
+        <h1 class="site-title">
+          <a href="../index.html"><span class="vis-trigger" id="vis-trigger">Vis</span></a>
+        </h1>
+        <p class="site-subtitle">1pc326ly.com / Notes</p>
+      </div>
+      <nav class="site-nav">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#notes" aria-current="page">Notes</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#contact">Contact</a>
+        <button class="theme-toggle" id="theme-toggle" type="button">dark</button>
+      </nav>
+    </header>
+
+    <main>
+      <a class="back-link" href="../index.html">← 목록으로</a>
+
+      <article>
+        <header class="article-header">
+          <h1 class="article-title">1 파섹은 왜 약 3.26 광년인가</h1>
+          <div class="article-meta">
+            <span>2026-10-19</span>
+            <span>Vis</span>
+            <span>Astronomy · Note</span>
+          </div>
+        </header>
+
+        <div class="abstract-box">
+          <span class="abstract-label">Abstract.</span>
+          1 파섹($1\text{ pc}$)은 연주시차가 $1''$인 천체까지의 거리로 정의된다.
+          간단한 삼각법과 국제천문연맹(IAU)의 상수 정의를 이용하면 $1\text{ pc} \approx 3.26156\text{ ly}$임을 바로 유도할 수 있다.
+        </div>
+
+        <section class="section">
+          <h2 class="section-heading">
+            <span class="section-num">1.</span>
+            정의와 작은 각 근사
+          </h2>
+          <p>
+            지구 공전 궤도의 평균 반지름을 $1\text{ AU}$라 할 때, 어떤 별에서 바라본 $1\text{ AU}$의 각크기(연주시차)가
+            $1\text{ arcsecond} = \frac{1}{3600}^\circ$가 되는 거리를 $1\text{ pc}$(parsec)이라 한다.
+          </p>
+          <div class="math-display">
+            $$1\text{ pc} = \frac{1\text{ AU}}{\tan(1'')} \approx \frac{1\text{ AU}}{1'' \text{ in rad}} = \frac{648{,}000}{\pi}\text{ AU}$$
+          </div>
+          <p>
+            IAU 2015 결의안에 따라 $1\text{ pc}$은 정확히 $\frac{648{,}000}{\pi}\text{ AU}$로 정의되며,
+            $1\text{ AU} = 149{,}597{,}870{,}700\text{ m}$이다.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2 class="section-heading">
+            <span class="section-num">2.</span>
+            광년으로 환산하기
+          </h2>
+          <p>
+            1 율리우스년($365.25\text{ d} = 31{,}557{,}600\text{ s}$) 동안 빛이 진공에서 진행하는 거리가 $1\text{ ly}$이므로,
+          </p>
+          <div class="math-display">
+            $$1\text{ ly} = c \cdot (365.25 \times 86{,}400\text{ s}) = 9{,}460{,}730{,}472{,}580{,}800\text{ m}$$
+          </div>
+          <div class="theorem-box">
+            <span class="theorem-title">결과.</span>
+            따라서 두 단위의 비율은 다음과 같다.
+            $$1\text{ pc} \approx 3.08567758 \times 10^{16}\text{ m} \approx 3.26156378\text{ ly}$$
+          </div>
+          <p>
+            이 도메인 이름 <code>1pc326ly.com</code>은 바로 이 환산식에서 가져왔다.
+            가까운 별까지의 거리조차 빛으로 3년이 넘는다는 사실은, 가끔 조급해질 때마다 좋은 기준점이 되어 준다.
+          </p>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Vis · 1pc326ly.com</span>
+      <span>Rendered with KaTeX</span>
+    </footer>
+  </div>
+
+  <div id="chokkomi-layer" aria-hidden="true"></div>
+
+  <script src="../js/chokkomi-svg.js"></script>
+  <script src="../js/chokkomi.js"></script>
+</body>
+</html>

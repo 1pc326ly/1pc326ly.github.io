@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+  <title>404 — 길을 잃었습니다 · 1pc326ly.com</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/chokkomi.css" />
+  <script src="/js/theme.js"></script>
+</head>
+<body>
+  <main class="notfound-wrap">
+    <div style="position: fixed; top: 1.5rem; right: 1.75rem;">
+      <button class="theme-toggle" id="theme-toggle" type="button">dark</button>
+    </div>
+
+    <div class="notfound-code">404 · PAGE NOT FOUND</div>
+
+    <div class="notfound-stage" id="notfound-chokkomi" title="쪼꼬미도 길을 잃은 것 같다">
+      <!-- Populated by chokkomi-svg.js -->
+    </div>
+
+    <p class="notfound-msg" id="notfound-line">어…? 여긴 어디지…</p>
+    <p class="notfound-sub">요청하신 페이지를 찾을 수 없습니다. 쪼꼬미도 같이 길을 잃은 모양입니다.</p>
+
+    <a class="swim-home-btn" href="/">
+      <span>집으로 헤엄쳐 가기</span>
+      <span aria-hidden="true">→</span>
+    </a>
+  </main>
+
+  <div id="chokkomi-layer" aria-hidden="true"></div>
+
+  <script src="/js/chokkomi-svg.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const stage = document.getElementById('notfound-chokkomi');
+      const line = document.getElementById('notfound-line');
+      if (stage && window.ChokkomiSVG) {
+        stage.innerHTML = window.ChokkomiSVG.lost404();
+        let clicks = 0;
+        const lines = [
+          '어…? 여긴 어디지…',
+          '음… 주인 집이 아닌데…',
+          '여기는 아무것도 없어…',
+          '같이 돌아갈래…?'
+        ];
+        stage.style.cursor = 'pointer';
+        stage.addEventListener('click', () => {
+          clicks = (clicks + 1) % lines.length;
+          line.textContent = lines[clicks];
+        });
+      }
+      if (window.ChokkomiSVG && window.ChokkomiSVG.printConsoleArt) {
+        window.ChokkomiSVG.printConsoleArt(true);
+      }
+    });
+  </script>
+</body>
+</html>
